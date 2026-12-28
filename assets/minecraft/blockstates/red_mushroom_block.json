@@ -1,0 +1,772 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "minecraft:block/red_mushroom_block"
+      },
+      "when": {
+        "OR": [
+          {
+            "down": "false",
+            "north": "true"
+          },
+          {
+            "down": "true",
+            "east": "true",
+            "north": "true",
+            "south": "true",
+            "up": "true",
+            "west": "true"
+          }
+        ]
+      }
+    },
+    {
+      "apply": {
+        "model": "minecraft:block/red_mushroom_block",
+        "uvlock": true,
+        "y": 90
+      },
+      "when": {
+        "OR": [
+          {
+            "down": "false",
+            "east": "true"
+          },
+          {
+            "down": "true",
+            "east": "true",
+            "north": "true",
+            "south": "true",
+            "up": "true",
+            "west": "true"
+          }
+        ]
+      }
+    },
+    {
+      "apply": {
+        "model": "minecraft:block/red_mushroom_block",
+        "uvlock": true,
+        "y": 180
+      },
+      "when": {
+        "OR": [
+          {
+            "down": "false",
+            "south": "true"
+          },
+          {
+            "down": "true",
+            "east": "true",
+            "north": "true",
+            "south": "true",
+            "up": "true",
+            "west": "true"
+          }
+        ]
+      }
+    },
+    {
+      "apply": {
+        "model": "minecraft:block/red_mushroom_block",
+        "uvlock": true,
+        "y": 270
+      },
+      "when": {
+        "OR": [
+          {
+            "down": "false",
+            "west": "true"
+          },
+          {
+            "down": "true",
+            "east": "true",
+            "north": "true",
+            "south": "true",
+            "up": "true",
+            "west": "true"
+          }
+        ]
+      }
+    },
+    {
+      "apply": {
+        "model": "minecraft:block/red_mushroom_block",
+        "uvlock": true,
+        "x": 270
+      },
+      "when": {
+        "OR": [
+          {
+            "down": "false",
+            "up": "true"
+          },
+          {
+            "down": "true",
+            "east": "true",
+            "north": "true",
+            "south": "true",
+            "up": "true",
+            "west": "true"
+          },
+          {
+            "down": "true",
+            "east": "false",
+            "north": "false",
+            "south": "false",
+            "up": "true",
+            "west": "false"
+          }
+        ]
+      }
+    },
+    {
+      "apply": {
+        "model": "minecraft:block/red_mushroom_block",
+        "uvlock": true,
+        "x": 90
+      },
+      "when": {
+        "OR": [
+          {
+            "down": "true",
+            "east": "true",
+            "north": "true",
+            "south": "true",
+            "up": "true",
+            "west": "true"
+          },
+          {
+            "down": "true",
+            "east": "false",
+            "north": "false",
+            "south": "false",
+            "up": "true",
+            "west": "false"
+          }
+        ]
+      }
+    },
+    {
+      "apply": {
+        "model": "minecraft:block/mushroom_block_inside"
+      },
+      "when": {
+        "OR": [
+          {
+            "down": "false",
+            "north": "false"
+          },
+          {
+            "down": "true",
+            "east": "false",
+            "north": "false",
+            "south": "false",
+            "up": "true",
+            "west": "false"
+          }
+        ]
+      }
+    },
+    {
+      "apply": {
+        "model": "minecraft:block/mushroom_block_inside",
+        "y": 90
+      },
+      "when": {
+        "OR": [
+          {
+            "down": "false",
+            "east": "false"
+          },
+          {
+            "down": "true",
+            "east": "false",
+            "north": "false",
+            "south": "false",
+            "up": "true",
+            "west": "false"
+          }
+        ]
+      }
+    },
+    {
+      "apply": {
+        "model": "minecraft:block/mushroom_block_inside",
+        "y": 180
+      },
+      "when": {
+        "OR": [
+          {
+            "down": "false",
+            "south": "false"
+          },
+          {
+            "down": "true",
+            "east": "false",
+            "north": "false",
+            "south": "false",
+            "up": "true",
+            "west": "false"
+          }
+        ]
+      }
+    },
+    {
+      "apply": {
+        "model": "minecraft:block/mushroom_block_inside",
+        "y": 270
+      },
+      "when": {
+        "OR": [
+          {
+            "down": "false",
+            "west": "false"
+          },
+          {
+            "down": "true",
+            "east": "false",
+            "north": "false",
+            "south": "false",
+            "up": "true",
+            "west": "false"
+          }
+        ]
+      }
+    },
+    {
+      "apply": {
+        "model": "minecraft:block/mushroom_block_inside",
+        "x": 270
+      },
+      "when": {
+        "OR": [
+          {
+            "down": "false",
+            "up": "false"
+          }
+        ]
+      }
+    },
+    {
+      "apply": {
+        "model": "minecraft:block/mushroom_block_inside",
+        "x": 90
+      },
+      "when": {
+        "OR": [
+          {
+            "down": "false"
+          }
+        ]
+      }
+    },
+    {
+      "apply": {
+        "model": "twilightforest:block/carminite_reactor"
+      },
+      "when": {
+        "down": "true",
+        "east": "true",
+        "north": "true",
+        "south": "true",
+        "up": "true",
+        "west": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "twilightforest:block/castle_brick"
+      },
+      "when": {
+        "down": "true",
+        "east": "true",
+        "north": "true",
+        "south": "true",
+        "up": "false",
+        "west": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "twilightforest:block/worn_castle_brick"
+      },
+      "when": {
+        "down": "true",
+        "east": "true",
+        "north": "true",
+        "south": "true",
+        "up": "false",
+        "west": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "twilightforest:block/cracked_castle_brick"
+      },
+      "when": {
+        "down": "true",
+        "east": "true",
+        "north": "true",
+        "south": "false",
+        "up": "true",
+        "west": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "twilightforest:block/castle_roof_tile"
+      },
+      "when": {
+        "down": "true",
+        "east": "true",
+        "north": "true",
+        "south": "false",
+        "up": "true",
+        "west": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "twilightforest:block/mossy_castle_brick"
+      },
+      "when": {
+        "down": "true",
+        "east": "true",
+        "north": "true",
+        "south": "false",
+        "up": "false",
+        "west": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "twilightforest:block/thick_castle_brick"
+      },
+      "when": {
+        "down": "true",
+        "east": "true",
+        "north": "true",
+        "south": "false",
+        "up": "false",
+        "west": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "twilightforest:block/encased_castle_brick_tile"
+      },
+      "when": {
+        "down": "true",
+        "east": "true",
+        "north": "false",
+        "south": "true",
+        "up": "true",
+        "west": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "twilightforest:block/bold_castle_brick_tile"
+      },
+      "when": {
+        "down": "true",
+        "east": "true",
+        "north": "false",
+        "south": "true",
+        "up": "true",
+        "west": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "twilightforest:block/encased_castle_brick_pillar"
+      },
+      "when": {
+        "down": "true",
+        "east": "true",
+        "north": "false",
+        "south": "true",
+        "up": "false",
+        "west": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "twilightforest:block/bold_castle_brick_pillar"
+      },
+      "when": {
+        "down": "true",
+        "east": "true",
+        "north": "false",
+        "south": "true",
+        "up": "false",
+        "west": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "twilightforest:block/pink_castle_rune_brick"
+      },
+      "when": {
+        "down": "true",
+        "east": "true",
+        "north": "false",
+        "south": "false",
+        "up": "true",
+        "west": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "twilightforest:block/blue_castle_rune_brick"
+      },
+      "when": {
+        "down": "true",
+        "east": "true",
+        "north": "false",
+        "south": "false",
+        "up": "true",
+        "west": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "twilightforest:block/yellow_castle_rune_brick"
+      },
+      "when": {
+        "down": "true",
+        "east": "true",
+        "north": "false",
+        "south": "false",
+        "up": "false",
+        "west": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "twilightforest:block/violet_castle_rune_brick"
+      },
+      "when": {
+        "down": "true",
+        "east": "true",
+        "north": "false",
+        "south": "false",
+        "up": "false",
+        "west": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "twilightforest:block/pink_castle_door"
+      },
+      "when": {
+        "down": "true",
+        "east": "false",
+        "north": "true",
+        "south": "true",
+        "up": "true",
+        "west": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "twilightforest:block/blue_castle_door"
+      },
+      "when": {
+        "down": "true",
+        "east": "false",
+        "north": "true",
+        "south": "true",
+        "up": "true",
+        "west": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "twilightforest:block/yellow_castle_door"
+      },
+      "when": {
+        "down": "true",
+        "east": "false",
+        "north": "true",
+        "south": "true",
+        "up": "false",
+        "west": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "twilightforest:block/violet_castle_door"
+      },
+      "when": {
+        "down": "true",
+        "east": "false",
+        "north": "true",
+        "south": "true",
+        "up": "false",
+        "west": "false"
+      }
+    },
+    {
+      "apply": [
+        {
+          "model": "twilightforest:block/deadrock"
+        },
+        {
+          "model": "twilightforest:block/deadrock",
+          "y": 90
+        },
+        {
+          "model": "twilightforest:block/deadrock",
+          "y": 180
+        },
+        {
+          "model": "twilightforest:block/deadrock",
+          "y": 270
+        },
+        {
+          "model": "twilightforest:block/deadrock_mirrored"
+        },
+        {
+          "model": "twilightforest:block/deadrock_mirrored",
+          "y": 90
+        },
+        {
+          "model": "twilightforest:block/deadrock_mirrored",
+          "y": 180
+        },
+        {
+          "model": "twilightforest:block/deadrock_mirrored",
+          "y": 270
+        }
+      ],
+      "when": {
+        "down": "true",
+        "east": "false",
+        "north": "true",
+        "south": "false",
+        "up": "true",
+        "west": "true"
+      }
+    },
+    {
+      "apply": [
+        {
+          "model": "twilightforest:block/cracked_deadrock"
+        },
+        {
+          "model": "twilightforest:block/cracked_deadrock",
+          "y": 90
+        },
+        {
+          "model": "twilightforest:block/cracked_deadrock",
+          "y": 180
+        },
+        {
+          "model": "twilightforest:block/cracked_deadrock",
+          "y": 270
+        },
+        {
+          "model": "twilightforest:block/cracked_deadrock_mirrored"
+        },
+        {
+          "model": "twilightforest:block/cracked_deadrock_mirrored",
+          "y": 90
+        },
+        {
+          "model": "twilightforest:block/cracked_deadrock_mirrored",
+          "y": 180
+        },
+        {
+          "model": "twilightforest:block/cracked_deadrock_mirrored",
+          "y": 270
+        }
+      ],
+      "when": {
+        "down": "true",
+        "east": "false",
+        "north": "true",
+        "south": "false",
+        "up": "true",
+        "west": "false"
+      }
+    },
+    {
+      "apply": [
+        {
+          "model": "twilightforest:block/weathered_deadrock"
+        },
+        {
+          "model": "twilightforest:block/weathered_deadrock",
+          "y": 90
+        },
+        {
+          "model": "twilightforest:block/weathered_deadrock",
+          "y": 180
+        },
+        {
+          "model": "twilightforest:block/weathered_deadrock",
+          "y": 270
+        },
+        {
+          "model": "twilightforest:block/weathered_deadrock_mirrored"
+        },
+        {
+          "model": "twilightforest:block/weathered_deadrock_mirrored",
+          "y": 90
+        },
+        {
+          "model": "twilightforest:block/weathered_deadrock_mirrored",
+          "y": 180
+        },
+        {
+          "model": "twilightforest:block/weathered_deadrock_mirrored",
+          "y": 270
+        }
+      ],
+      "when": {
+        "down": "true",
+        "east": "false",
+        "north": "true",
+        "south": "false",
+        "up": "false",
+        "west": "true"
+      }
+    },
+    {
+      "apply": [
+        {
+          "model": "twilightforest:block/trollsteinn"
+        },
+        {
+          "model": "twilightforest:block/trollsteinn",
+          "y": 90
+        },
+        {
+          "model": "twilightforest:block/trollsteinn",
+          "y": 180
+        },
+        {
+          "model": "twilightforest:block/trollsteinn",
+          "y": 270
+        },
+        {
+          "model": "twilightforest:block/trollsteinn_mirrored"
+        },
+        {
+          "model": "twilightforest:block/trollsteinn_mirrored",
+          "y": 90
+        },
+        {
+          "model": "twilightforest:block/trollsteinn_mirrored",
+          "y": 180
+        },
+        {
+          "model": "twilightforest:block/trollsteinn_mirrored",
+          "y": 270
+        }
+      ],
+      "when": {
+        "down": "true",
+        "east": "false",
+        "north": "true",
+        "south": "false",
+        "up": "false",
+        "west": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "twilightforest:block/underbrick"
+      },
+      "when": {
+        "down": "true",
+        "east": "false",
+        "north": "false",
+        "south": "true",
+        "up": "true",
+        "west": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "twilightforest:block/mossy_underbrick"
+      },
+      "when": {
+        "down": "true",
+        "east": "false",
+        "north": "false",
+        "south": "true",
+        "up": "true",
+        "west": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "twilightforest:block/cracked_underbrick"
+      },
+      "when": {
+        "down": "true",
+        "east": "false",
+        "north": "false",
+        "south": "true",
+        "up": "false",
+        "west": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "twilightforest:block/underbrick_floor"
+      },
+      "when": {
+        "down": "true",
+        "east": "false",
+        "north": "false",
+        "south": "true",
+        "up": "false",
+        "west": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "twilightforest:block/nagastone"
+      },
+      "when": {
+        "down": "true",
+        "east": "false",
+        "north": "false",
+        "south": "false",
+        "up": "true",
+        "west": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "twilightforest:block/nagastone_head"
+      },
+      "when": {
+        "down": "true",
+        "east": "false",
+        "north": "false",
+        "south": "false",
+        "up": "false",
+        "west": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "twilightforest:block/etched_nagastone"
+      },
+      "when": {
+        "down": "true",
+        "east": "false",
+        "north": "false",
+        "south": "false",
+        "up": "false",
+        "west": "false"
+      }
+    }
+  ]
+}

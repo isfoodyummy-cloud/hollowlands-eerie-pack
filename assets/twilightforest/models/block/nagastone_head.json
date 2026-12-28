@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "twilightforest:block/nagastone_head_front",
+    "down": "twilightforest:block/nagastone_head_top",
+    "up": "twilightforest:block/nagastone_head_top",
+    "north": "twilightforest:block/nagastone_head_front",
+    "east": "twilightforest:block/nagastone_head_front",
+    "south": "twilightforest:block/nagastone_head_front",
+    "west": "twilightforest:block/nagastone_head_front"
+  }
+}

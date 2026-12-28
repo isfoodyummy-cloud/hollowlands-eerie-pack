@@ -1,0 +1,936 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "minecraft:block/brown_mushroom_block"
+      },
+      "when": {
+        "OR": [
+          {
+            "down": "false",
+            "north": "true"
+          },
+          {
+            "down": "true",
+            "east": "true",
+            "north": "true",
+            "south": "true",
+            "up": "true",
+            "west": "true"
+          },
+          {
+            "down": "true",
+            "east": "true",
+            "north": "true",
+            "south": "false",
+            "up": "true",
+            "west": "false"
+          },
+          {
+            "down": "true",
+            "east": "false",
+            "north": "true",
+            "south": "false",
+            "up": "true",
+            "west": "true"
+          },
+          {
+            "down": "true",
+            "east": "false",
+            "north": "true",
+            "south": "false",
+            "up": "true",
+            "west": "false"
+          }
+        ]
+      }
+    },
+    {
+      "apply": {
+        "model": "minecraft:block/brown_mushroom_block",
+        "uvlock": true,
+        "y": 90
+      },
+      "when": {
+        "OR": [
+          {
+            "down": "false",
+            "east": "true"
+          },
+          {
+            "down": "true",
+            "east": "true",
+            "north": "true",
+            "south": "true",
+            "up": "true",
+            "west": "true"
+          },
+          {
+            "down": "true",
+            "east": "true",
+            "north": "true",
+            "south": "false",
+            "up": "true",
+            "west": "false"
+          },
+          {
+            "down": "true",
+            "east": "true",
+            "north": "false",
+            "south": "true",
+            "up": "true",
+            "west": "false"
+          },
+          {
+            "down": "true",
+            "east": "true",
+            "north": "false",
+            "south": "false",
+            "up": "true",
+            "west": "false"
+          }
+        ]
+      }
+    },
+    {
+      "apply": {
+        "model": "minecraft:block/brown_mushroom_block",
+        "uvlock": true,
+        "y": 180
+      },
+      "when": {
+        "OR": [
+          {
+            "down": "false",
+            "south": "true"
+          },
+          {
+            "down": "true",
+            "east": "true",
+            "north": "true",
+            "south": "true",
+            "up": "true",
+            "west": "true"
+          },
+          {
+            "down": "true",
+            "east": "true",
+            "north": "false",
+            "south": "true",
+            "up": "true",
+            "west": "false"
+          },
+          {
+            "down": "true",
+            "east": "false",
+            "north": "false",
+            "south": "true",
+            "up": "true",
+            "west": "true"
+          },
+          {
+            "down": "true",
+            "east": "false",
+            "north": "false",
+            "south": "true",
+            "up": "true",
+            "west": "false"
+          }
+        ]
+      }
+    },
+    {
+      "apply": {
+        "model": "minecraft:block/brown_mushroom_block",
+        "uvlock": true,
+        "y": 270
+      },
+      "when": {
+        "OR": [
+          {
+            "down": "false",
+            "west": "true"
+          },
+          {
+            "down": "true",
+            "east": "true",
+            "north": "true",
+            "south": "true",
+            "up": "true",
+            "west": "true"
+          },
+          {
+            "down": "true",
+            "east": "false",
+            "north": "true",
+            "south": "false",
+            "up": "true",
+            "west": "true"
+          },
+          {
+            "down": "true",
+            "east": "false",
+            "north": "false",
+            "south": "true",
+            "up": "true",
+            "west": "true"
+          },
+          {
+            "down": "true",
+            "east": "false",
+            "north": "false",
+            "south": "false",
+            "up": "true",
+            "west": "true"
+          }
+        ]
+      }
+    },
+    {
+      "apply": {
+        "model": "minecraft:block/brown_mushroom_block",
+        "uvlock": true,
+        "x": 270
+      },
+      "when": {
+        "OR": [
+          {
+            "down": "false",
+            "up": "true"
+          },
+          {
+            "down": "true",
+            "east": "true",
+            "north": "true",
+            "south": "true",
+            "up": "true",
+            "west": "true"
+          },
+          {
+            "down": "true",
+            "east": "true",
+            "north": "true",
+            "south": "false",
+            "up": "true",
+            "west": "false"
+          },
+          {
+            "down": "true",
+            "east": "true",
+            "north": "false",
+            "south": "true",
+            "up": "true",
+            "west": "false"
+          },
+          {
+            "down": "true",
+            "east": "true",
+            "north": "false",
+            "south": "false",
+            "up": "true",
+            "west": "false"
+          },
+          {
+            "down": "true",
+            "east": "false",
+            "north": "true",
+            "south": "false",
+            "up": "true",
+            "west": "true"
+          },
+          {
+            "down": "true",
+            "east": "false",
+            "north": "true",
+            "south": "false",
+            "up": "true",
+            "west": "false"
+          },
+          {
+            "down": "true",
+            "east": "false",
+            "north": "false",
+            "south": "true",
+            "up": "true",
+            "west": "true"
+          },
+          {
+            "down": "true",
+            "east": "false",
+            "north": "false",
+            "south": "true",
+            "up": "true",
+            "west": "false"
+          },
+          {
+            "down": "true",
+            "east": "false",
+            "north": "false",
+            "south": "false",
+            "up": "true",
+            "west": "true"
+          },
+          {
+            "down": "true",
+            "east": "false",
+            "north": "false",
+            "south": "false",
+            "up": "true",
+            "west": "false"
+          }
+        ]
+      }
+    },
+    {
+      "apply": {
+        "model": "minecraft:block/brown_mushroom_block",
+        "uvlock": true,
+        "x": 90
+      },
+      "when": {
+        "OR": [
+          {
+            "down": "true",
+            "east": "true",
+            "north": "true",
+            "south": "true",
+            "up": "true",
+            "west": "true"
+          },
+          {
+            "down": "true",
+            "east": "true",
+            "north": "true",
+            "south": "false",
+            "up": "true",
+            "west": "false"
+          },
+          {
+            "down": "true",
+            "east": "true",
+            "north": "false",
+            "south": "true",
+            "up": "true",
+            "west": "false"
+          },
+          {
+            "down": "true",
+            "east": "true",
+            "north": "false",
+            "south": "false",
+            "up": "true",
+            "west": "false"
+          },
+          {
+            "down": "true",
+            "east": "false",
+            "north": "true",
+            "south": "false",
+            "up": "true",
+            "west": "true"
+          },
+          {
+            "down": "true",
+            "east": "false",
+            "north": "true",
+            "south": "false",
+            "up": "true",
+            "west": "false"
+          },
+          {
+            "down": "true",
+            "east": "false",
+            "north": "false",
+            "south": "true",
+            "up": "true",
+            "west": "true"
+          },
+          {
+            "down": "true",
+            "east": "false",
+            "north": "false",
+            "south": "true",
+            "up": "true",
+            "west": "false"
+          },
+          {
+            "down": "true",
+            "east": "false",
+            "north": "false",
+            "south": "false",
+            "up": "true",
+            "west": "true"
+          },
+          {
+            "down": "true",
+            "east": "false",
+            "north": "false",
+            "south": "false",
+            "up": "true",
+            "west": "false"
+          }
+        ]
+      }
+    },
+    {
+      "apply": {
+        "model": "minecraft:block/mushroom_block_inside"
+      },
+      "when": {
+        "OR": [
+          {
+            "down": "false",
+            "north": "false"
+          },
+          {
+            "down": "true",
+            "east": "true",
+            "north": "false",
+            "south": "true",
+            "up": "true",
+            "west": "false"
+          },
+          {
+            "down": "true",
+            "east": "true",
+            "north": "false",
+            "south": "false",
+            "up": "true",
+            "west": "false"
+          },
+          {
+            "down": "true",
+            "east": "false",
+            "north": "false",
+            "south": "true",
+            "up": "true",
+            "west": "true"
+          },
+          {
+            "down": "true",
+            "east": "false",
+            "north": "false",
+            "south": "true",
+            "up": "true",
+            "west": "false"
+          },
+          {
+            "down": "true",
+            "east": "false",
+            "north": "false",
+            "south": "false",
+            "up": "true",
+            "west": "true"
+          },
+          {
+            "down": "true",
+            "east": "false",
+            "north": "false",
+            "south": "false",
+            "up": "true",
+            "west": "false"
+          }
+        ]
+      }
+    },
+    {
+      "apply": {
+        "model": "minecraft:block/mushroom_block_inside",
+        "y": 90
+      },
+      "when": {
+        "OR": [
+          {
+            "down": "false",
+            "east": "false"
+          },
+          {
+            "down": "true",
+            "east": "false",
+            "north": "true",
+            "south": "false",
+            "up": "true",
+            "west": "true"
+          },
+          {
+            "down": "true",
+            "east": "false",
+            "north": "true",
+            "south": "false",
+            "up": "true",
+            "west": "false"
+          },
+          {
+            "down": "true",
+            "east": "false",
+            "north": "false",
+            "south": "true",
+            "up": "true",
+            "west": "true"
+          },
+          {
+            "down": "true",
+            "east": "false",
+            "north": "false",
+            "south": "true",
+            "up": "true",
+            "west": "false"
+          },
+          {
+            "down": "true",
+            "east": "false",
+            "north": "false",
+            "south": "false",
+            "up": "true",
+            "west": "true"
+          },
+          {
+            "down": "true",
+            "east": "false",
+            "north": "false",
+            "south": "false",
+            "up": "true",
+            "west": "false"
+          }
+        ]
+      }
+    },
+    {
+      "apply": {
+        "model": "minecraft:block/mushroom_block_inside",
+        "y": 180
+      },
+      "when": {
+        "OR": [
+          {
+            "down": "false",
+            "south": "false"
+          },
+          {
+            "down": "true",
+            "east": "true",
+            "north": "true",
+            "south": "false",
+            "up": "true",
+            "west": "false"
+          },
+          {
+            "down": "true",
+            "east": "true",
+            "north": "false",
+            "south": "false",
+            "up": "true",
+            "west": "false"
+          },
+          {
+            "down": "true",
+            "east": "false",
+            "north": "true",
+            "south": "false",
+            "up": "true",
+            "west": "true"
+          },
+          {
+            "down": "true",
+            "east": "false",
+            "north": "true",
+            "south": "false",
+            "up": "true",
+            "west": "false"
+          },
+          {
+            "down": "true",
+            "east": "false",
+            "north": "false",
+            "south": "false",
+            "up": "true",
+            "west": "true"
+          },
+          {
+            "down": "true",
+            "east": "false",
+            "north": "false",
+            "south": "false",
+            "up": "true",
+            "west": "false"
+          }
+        ]
+      }
+    },
+    {
+      "apply": {
+        "model": "minecraft:block/mushroom_block_inside",
+        "y": 270
+      },
+      "when": {
+        "OR": [
+          {
+            "down": "false",
+            "west": "false"
+          },
+          {
+            "down": "true",
+            "east": "true",
+            "north": "true",
+            "south": "false",
+            "up": "true",
+            "west": "false"
+          },
+          {
+            "down": "true",
+            "east": "true",
+            "north": "false",
+            "south": "true",
+            "up": "true",
+            "west": "false"
+          },
+          {
+            "down": "true",
+            "east": "true",
+            "north": "false",
+            "south": "false",
+            "up": "true",
+            "west": "false"
+          },
+          {
+            "down": "true",
+            "east": "false",
+            "north": "true",
+            "south": "false",
+            "up": "true",
+            "west": "false"
+          },
+          {
+            "down": "true",
+            "east": "false",
+            "north": "false",
+            "south": "true",
+            "up": "true",
+            "west": "false"
+          },
+          {
+            "down": "true",
+            "east": "false",
+            "north": "false",
+            "south": "false",
+            "up": "true",
+            "west": "false"
+          }
+        ]
+      }
+    },
+    {
+      "apply": {
+        "model": "minecraft:block/mushroom_block_inside",
+        "x": 270
+      },
+      "when": {
+        "OR": [
+          {
+            "down": "false",
+            "up": "false"
+          }
+        ]
+      }
+    },
+    {
+      "apply": {
+        "model": "minecraft:block/mushroom_block_inside",
+        "x": 90
+      },
+      "when": {
+        "OR": [
+          {
+            "down": "false"
+          }
+        ]
+      }
+    },
+    {
+      "apply": {
+        "model": "twilightforest:block/mazestone"
+      },
+      "when": {
+        "down": "true",
+        "east": "true",
+        "north": "true",
+        "south": "true",
+        "up": "true",
+        "west": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "twilightforest:block/mazestone_brick"
+      },
+      "when": {
+        "down": "true",
+        "east": "true",
+        "north": "true",
+        "south": "true",
+        "up": "false",
+        "west": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "twilightforest:block/cut_mazestone"
+      },
+      "when": {
+        "down": "true",
+        "east": "true",
+        "north": "true",
+        "south": "true",
+        "up": "false",
+        "west": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "twilightforest:block/decorative_mazestone"
+      },
+      "when": {
+        "down": "true",
+        "east": "true",
+        "north": "true",
+        "south": "false",
+        "up": "true",
+        "west": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "twilightforest:block/cracked_mazestone"
+      },
+      "when": {
+        "down": "true",
+        "east": "true",
+        "north": "true",
+        "south": "false",
+        "up": "false",
+        "west": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "twilightforest:block/mossy_mazestone"
+      },
+      "when": {
+        "down": "true",
+        "east": "true",
+        "north": "true",
+        "south": "false",
+        "up": "false",
+        "west": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "twilightforest:block/mazestone_mosaic"
+      },
+      "when": {
+        "down": "true",
+        "east": "true",
+        "north": "false",
+        "south": "true",
+        "up": "true",
+        "west": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "twilightforest:block/mazestone_border"
+      },
+      "when": {
+        "down": "true",
+        "east": "true",
+        "north": "false",
+        "south": "true",
+        "up": "false",
+        "west": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "twilightforest:block/towerwood"
+      },
+      "when": {
+        "down": "true",
+        "east": "true",
+        "north": "false",
+        "south": "true",
+        "up": "false",
+        "west": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "twilightforest:block/encased_towerwood"
+      },
+      "when": {
+        "down": "true",
+        "east": "true",
+        "north": "false",
+        "south": "false",
+        "up": "true",
+        "west": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "twilightforest:block/cracked_towerwood"
+      },
+      "when": {
+        "down": "true",
+        "east": "true",
+        "north": "false",
+        "south": "false",
+        "up": "false",
+        "west": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "twilightforest:block/mossy_towerwood"
+      },
+      "when": {
+        "down": "true",
+        "east": "true",
+        "north": "false",
+        "south": "false",
+        "up": "false",
+        "west": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "twilightforest:block/infested_towerwood"
+      },
+      "when": {
+        "down": "true",
+        "east": "false",
+        "north": "true",
+        "south": "true",
+        "up": "true",
+        "west": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "twilightforest:block/reappearing_block"
+      },
+      "when": {
+        "down": "true",
+        "east": "false",
+        "north": "true",
+        "south": "true",
+        "up": "true",
+        "west": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "twilightforest:block/reappearing_block_active"
+      },
+      "when": {
+        "down": "true",
+        "east": "false",
+        "north": "true",
+        "south": "true",
+        "up": "false",
+        "west": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "twilightforest:block/vanishing_block"
+      },
+      "when": {
+        "down": "true",
+        "east": "false",
+        "north": "true",
+        "south": "true",
+        "up": "false",
+        "west": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "twilightforest:block/vanishing_block_active"
+      },
+      "when": {
+        "down": "true",
+        "east": "false",
+        "north": "true",
+        "south": "false",
+        "up": "false",
+        "west": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "twilightforest:block/unbreakable_vanishing_block"
+      },
+      "when": {
+        "down": "true",
+        "east": "false",
+        "north": "true",
+        "south": "false",
+        "up": "false",
+        "west": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "twilightforest:block/locked_vanishing_block"
+      },
+      "when": {
+        "down": "true",
+        "east": "false",
+        "north": "false",
+        "south": "true",
+        "up": "false",
+        "west": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "twilightforest:block/carminite_builder"
+      },
+      "when": {
+        "down": "true",
+        "east": "false",
+        "north": "false",
+        "south": "true",
+        "up": "false",
+        "west": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "twilightforest:block/antibuilder"
+      },
+      "when": {
+        "down": "true",
+        "east": "false",
+        "north": "false",
+        "south": "false",
+        "up": "false",
+        "west": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "twilightforest:block/ghast_trap"
+      },
+      "when": {
+        "down": "true",
+        "east": "false",
+        "north": "false",
+        "south": "false",
+        "up": "false",
+        "west": "false"
+      }
+    }
+  ]
+}
